@@ -1,0 +1,58 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /MotionPlanning1
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Color: 160; 160; 160
+      Value: true
+    - Class: moveit_rviz_plugin/MotionPlanning
+      Name: MotionPlanning
+      Planned Path:
+        Loop Animation: true
+        Show Robot Visual: true
+        Show Robot Collision: false
+        Show Trail: true
+        Trail Step Size: 2
+        State Display Time: 0.05 s
+        Trajectory Topic: display_planned_path
+      Planning Request:
+        Query Start State: false
+        Query Goal State: false
+        Colliding Link Color: 255; 0; 0
+      Planning Scene Topic: monitored_planning_scene
+      Robot Description: robot_description
+      Scene Geometry:
+        Scene Alpha: 1
+      Scene Robot:
+        Robot Alpha: 1.0
+      Value: true
+  Global Options:
+    Background Color: 255; 255; 255
+    Fixed Frame: base_link
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 1.6
+      Focal Point:
+        X: -0.05
+        Y: 0.15
+        Z: 0.30
+      Name: Current View
+      Pitch: 0.42
+      Target Frame: base_link
+      Yaw: -0.70
+Window Geometry:
+  Height: 975
+  Width: 1200
